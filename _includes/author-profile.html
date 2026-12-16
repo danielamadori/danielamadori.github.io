@@ -124,7 +124,7 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
         pagina. In _config.yml sta nella forma "nome AT dominio", e qui le due
         meta' finiscono in due attributi, ciascuna scritta al contrario: niente
         chiocciola, niente indirizzo da riconoscere, nemmeno spezzato in due.
-        Lo script in fondo le rimette insieme, scrive il collegamento e mostra
+        assets/js/email.js le rimette insieme, scrive il collegamento e mostra
         la riga, che cosi' ha l'aspetto di tutte le altre. Senza JavaScript
         resta l'immagine, che era la soluzione di prima.{% endcomment %}
         {% if author.email contains " AT " %}{% assign posta = author.email | split: " AT " %}{% else %}{% assign posta = author.email | split: "@" %}{% endif %}
@@ -141,29 +141,3 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
     </ul>
   </div>
 </div>
-
-<script>
-/* Rimette insieme la mail dai due pezzi rovesciati che stanno negli attributi,
-   e solo allora mostra la riga. Chi raccoglie indirizzi leggendo l'HTML senza
-   eseguire il JavaScript non trova niente da raccogliere. Niente commenti con
-   la doppia barra: il layout compress del tema toglie gli a capo e si
-   mangerebbe il resto dello script. */
-(function () {
-  function rovescia(s) {
-    return (s || '').split('').reverse().join('');
-  }
-  var voci = document.querySelectorAll('a.author__email');
-  for (var i = 0; i < voci.length; i++) {
-    var a = voci[i];
-    var nome = rovescia(a.getAttribute('data-nome'));
-    var casa = rovescia(a.getAttribute('data-casa'));
-    if (!nome || !casa) { continue; }
-    var posta = nome + '@' + casa;
-    a.href = 'mailto:' + posta;
-    a.querySelector('span').textContent = posta;
-    a.removeAttribute('data-nome');
-    a.removeAttribute('data-casa');
-    a.removeAttribute('hidden');
-  }
-})();
-</script>

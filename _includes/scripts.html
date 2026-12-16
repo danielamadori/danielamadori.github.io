@@ -1,4 +1,8 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
+{% comment %}Ricompone la mail della barra laterale, che nella pagina sta in
+due pezzi rovesciati. File a parte e non riga dentro author-profile.html: li'
+il testo dello script e' finito per comparire in pagina.{% endcomment %}
+<script src="{{ base_path }}/assets/js/email.js"></script>
 
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
