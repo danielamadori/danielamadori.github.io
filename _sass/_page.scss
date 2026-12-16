@@ -5,6 +5,11 @@
 #main {
   @include container;
   @include clearfix;
+  /* Il corpo e' una colonna flessibile, e un elemento flessibile con i
+     margini laterali automatici non viene allargato al contenitore ma
+     dimensionato sul contenuto. Questo lo riporta a com'era: largo quanto
+     il contenitore, fino a max-width, e centrato. */
+  width: 100%;
   margin-top: 2em;
   /* Lo stacco dal pie' di pagina sta qui, perche' .page__footer usa
      margin-top: auto per restare in fondo alle pagine corte. */
