@@ -20,7 +20,6 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
     {% if site.author.bitbucket %}
       <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}" target="_blank"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
     {% endif %}
-    <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" target="_blank"><i class="fa fa-fw fa-rss-square" aria-hidden="true"></i> {{ ui.feed_label | default: "Feed" }}</a></li>
   </ul>
 </div>
 
