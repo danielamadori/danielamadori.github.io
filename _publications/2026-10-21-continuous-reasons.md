@@ -19,6 +19,7 @@ excerpt: >-
 date: 2026-10-21
 venue: '17th International Conference on Scalable Uncertainty Management (SUM 2026), Athens, Greece, LNAI vol. 17188, pp. 346-360'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-032-43514-9_23'
+doi: '10.1007/978-3-032-43514-9_23'
 citation: 'Amadori, D., Chini, E., Sala, P. (2026). &quot;Continuous Reasons for Random Forests via Budgeted Ordered Binary Decision Diagrams Compilation.&quot; <i>17th International Conference on Scalable Uncertainty Management (SUM 2026)</i>, LNAI vol. 17188, pp. 346-360.'
 ---
 Presented at SUM 2026 (NTUA, Athens, 21-23 October 2026) and published by Springer on 5 November

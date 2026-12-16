@@ -56,6 +56,9 @@
 .xp__dove{font-weight:600;color:var(--ink);margin-bottom:.3em}
 .xp__det ul{margin:0;padding-left:1.1em;list-style:disc}
 .xp__det li{margin:.12em 0}
+.xp__det a{color:#52adc8}
+.xp__abs{margin-top:.5em;padding-top:.45em;border-top:1px solid var(--rule);
+         color:var(--thin);text-align:justify;hyphens:auto}
 .xp__track{position:relative;height:1.45em}
 .xp__body{position:relative}
 .xp__grid{position:absolute;left:var(--label);right:0;top:0;bottom:0;pointer-events:none;z-index:0}
@@ -97,6 +100,16 @@
 <script>
 (function () {
   var dati = {{ site.data.experience | jsonify }};
+
+  /* DOI e abstract delle pubblicazioni: stanno nelle schede di _publications/ e
+     non si ricopiano qui, altrimenti sarebbero due fonti per lo stesso dato. La
+     chiave e' il titolo, che in experience.yml deve essere scritto identico. Il
+     titolo di un paper non viene mai tradotto, quindi la chiave regge anche dopo
+     il passaggio del dizionario qui sotto. Un paper senza DOI, come quelli su
+     CEUR-WS che non ne assegna, porta solo il link al PDF. */
+  var PUB = {};
+  {% for p in site.publications %}PUB[{{ p.title | jsonify }}] = {doi: {{ p.doi | jsonify }}, url: {{ p.paperurl | jsonify }}, abs: {{ p.excerpt | strip | jsonify }}};
+  {% endfor %}
 
   /* Le stringhe nella lingua della pagina. I dati di _data/experience.yml restano
      in inglese; qui si traducono con il dizionario di _data/i18n.yml, per
@@ -290,13 +303,31 @@
   /* sotto = il corso di laurea sta gia' sotto il nome della riga: non si ripete */
   /* un evento puntuale non ripete il periodo: sarebbe il solo mese di inizio, e
      nelle pubblicazioni il dettaglio porta gia' la data della conferenza per esteso */
+  /* i paper stanno fuori dal sito: il link apre una scheda nuova e non perde la pagina */
+  function collega(href, testo) {
+    return '<a href="' + href + '" target="_blank" rel="noopener">' + testo + '</a>';
+  }
+  function dominio(u) {
+    var m = String(u).match(/^https?:\/\/([^\/]+)/);
+    return m ? m[1].replace(/^www\./, '') : u;
+  }
+
   function pannello(v, sotto) {
     var d = document.createElement('div');
     d.className = 'xp__det';
-    var righe = (v.notes && v.notes.length) ? v.notes
+    var righe = (v.notes && v.notes.length) ? v.notes.slice()
               : [sotto ? '' : v.detail, v.point ? '' : periodo(v)].filter(function (t) { return t; });
+    var p = PUB[v.name];
+    if (p) {
+      if (p.doi) {
+        righe.push('DOI: ' + collega('https://doi.org/' + p.doi, p.doi));
+      } else if (p.url) {
+        righe.push('PDF: ' + collega(p.url, dominio(p.url)));
+      }
+    }
     d.innerHTML = (v.where ? '<div class="xp__dove">' + v.where + '</div>' : '') +
-                  (righe.length ? '<ul><li>' + righe.join('</li><li>') + '</li></ul>' : '');
+                  (righe.length ? '<ul><li>' + righe.join('</li><li>') + '</li></ul>' : '') +
+                  (p && p.abs ? '<div class="xp__abs">' + p.abs + '</div>' : '');
     return d;
   }
 

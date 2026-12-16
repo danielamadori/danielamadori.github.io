@@ -16,6 +16,7 @@ excerpt: >-
 date: 2026-12-14
 venue: 'Information Systems, vol. 145, art. 102843'
 paperurl: 'https://doi.org/10.1016/j.is.2026.102843'
+doi: '10.1016/j.is.2026.102843'
 citation: 'Chini, E., Amadori, D., Sala, P. (2027). &quot;On-the-fly strategy synthesis for expected impacts.&quot; <i>Information Systems</i>, vol. 145, 102843. https://doi.org/10.1016/j.is.2026.102843'
 ---
 Published online in December 2026 in *Information Systems* (Elsevier), vol. 145, art. 102843,
