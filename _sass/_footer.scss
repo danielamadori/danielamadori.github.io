@@ -4,17 +4,12 @@
 
 .page__footer {
   @include clearfix;
-  float: left;
   margin-left: 0;
   margin-right: 0;
   width: 100%;
-  clear: both;
-  /* sticky footer fix start */
-  position: absolute;
-  bottom: 0em;
-  height: auto;
-  /* sticky footer fix end */
-  margin-top: 3em;
+  /* Si prende lo spazio avanzato: in fondo allo schermo sulle pagine corte,
+     subito dopo il contenuto su quelle lunghe. */
+  margin-top: auto;
   color: mix(#fff, $gray, 25%);
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
@@ -27,9 +22,9 @@
     @include clearfix;
     margin-left: auto;
     margin-right: auto;
-    margin-top: 2em;
     max-width: 100%;
-    padding: 0 1em 2em;
+    /* Una riga sola: stesso respiro sopra e sotto. */
+    padding: 1em;
 
     @include breakpoint($x-large) {
       max-width: $x-large;

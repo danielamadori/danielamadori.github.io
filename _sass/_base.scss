@@ -2,15 +2,22 @@
    BASE ELEMENTS
    ========================================================================== */
 html {
-  /* sticky footer fix */
   position: relative;
   min-height: 100%;
 }
 
+/* Pie' di pagina in fondo, senza numeri magici: la pagina e' una colonna
+   flessibile e il pie' si prende lo spazio avanzato con margin-top: auto.
+   Prima era posizionato in assoluto e il corpo gli riservava 9em fisse,
+   tarate su un pie' di tre righe: con una riga sola restavano 70 px di
+   bianco, e su schermo stretto, dove il testo va a capo, ne restavano
+   troppo pochi. */
 body {
   margin: 0;
   padding: 0;
-  padding-bottom: 9em;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   color: $text-color;
   font-family: $global-font-family;
   line-height: 1.5;
