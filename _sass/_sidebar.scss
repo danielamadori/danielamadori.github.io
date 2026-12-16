@@ -234,4 +234,11 @@
       text-decoration: underline;
     }
   }
+
+  /* La riga della mail compare solo quando lo script l'ha ricomposta; senza
+     JavaScript resta l'immagine. La regola serve esplicita, perche' la "a"
+     qui sopra ha la meglio sull'attributo hidden del browser. */
+  a[hidden] {
+    display: none;
+  }
 }
