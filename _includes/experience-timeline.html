@@ -307,22 +307,23 @@
   function collega(href, testo) {
     return '<a href="' + href + '" target="_blank" rel="noopener">' + testo + '</a>';
   }
-  function dominio(u) {
-    var m = String(u).match(/^https?:\/\/([^\/]+)/);
-    return m ? m[1].replace(/^www\./, '') : u;
-  }
 
   function pannello(v, sotto) {
     var d = document.createElement('div');
     d.className = 'xp__det';
     var righe = (v.notes && v.notes.length) ? v.notes.slice()
               : [sotto ? '' : v.detail, v.point ? '' : periodo(v)].filter(function (t) { return t; });
+    /* una sede dice da se' se e' una rivista o una conferenza: l'etichetta si
+       traduce come il resto della riga, dove gia' si leggono Atene e dicembre */
+    if (v.venue_type && righe.length) {
+      righe[0] = T(v.venue_type === 'journal' ? 'Journal' : 'Conference') + ': ' + righe[0];
+    }
     var p = PUB[v.name];
     if (p) {
       if (p.doi) {
         righe.push('DOI: ' + collega('https://doi.org/' + p.doi, p.doi));
       } else if (p.url) {
-        righe.push('PDF: ' + collega(p.url, dominio(p.url)));
+        righe.push(collega(p.url, 'Link'));
       }
     }
     var testa = v.where || (p && p.aut) || '';

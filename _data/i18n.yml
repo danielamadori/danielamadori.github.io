@@ -96,6 +96,8 @@ it:
     '<a href="https://www.iisgalilei.eu" target="_blank">IIS Galileo Galilei</a>, ITT – Computer Science': '<a href="https://www.iisgalilei.eu" target="_blank">IIS Galileo Galilei</a>, ITT – Informatica'
     "Subjects: Technology and Engineering of Information and Telecommunications Systems; Systems and Networks; Project Management and Business Organization": "Materie: Tecnologie e progettazione di sistemi informatici e di telecomunicazioni; Sistemi e reti; Gestione progetto e organizzazione d'impresa"
     # sedi delle pubblicazioni: i titoli dei paper restano in inglese
+    "Journal": "Rivista"
+    "Conference": "Conferenza"
     "Information Systems, vol. 145, art. 102843, December 2026": "Information Systems, vol. 145, art. 102843, dicembre 2026"
     "SUM 2026, Athens, 21-23 October 2026": "SUM 2026, Atene, 21-23 ottobre 2026"
     "ICTCS 2026, Udine, 7-9 September 2026": "ICTCS 2026, Udine, 7-9 settembre 2026"
@@ -186,6 +188,8 @@ de:
     '<a href="https://www.iisgalilei.eu" target="_blank">IIS Galileo Galilei</a>, ITT – Computer Science': '<a href="https://www.iisgalilei.eu" target="_blank">IIS Galileo Galilei</a>, ITT – Informatik'
     "Subjects: Technology and Engineering of Information and Telecommunications Systems; Systems and Networks; Project Management and Business Organization": "Fächer: Technologie und Entwurf von Informatik- und Telekommunikationssystemen; Systeme und Netzwerke; Projektmanagement und Betriebsorganisation"
     # Konferenzorte: die Titel der Paper bleiben englisch
+    "Journal": "Zeitschrift"
+    "Conference": "Konferenz"
     "Information Systems, vol. 145, art. 102843, December 2026": "Information Systems, Bd. 145, Art. 102843, Dezember 2026"
     "SUM 2026, Athens, 21-23 October 2026": "SUM 2026, Athen, 21.–23. Oktober 2026"
     "ICTCS 2026, Udine, 7-9 September 2026": "ICTCS 2026, Udine, 7.–9. September 2026"
