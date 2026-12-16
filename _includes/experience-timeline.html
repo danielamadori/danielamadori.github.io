@@ -110,6 +110,10 @@
   var PUB = {};
   {% for p in site.publications %}PUB[{{ p.title | jsonify }}] = {aut: {{ p.authors | jsonify }}, doi: {{ p.doi | jsonify }}, url: {{ p.paperurl | jsonify }}, abs: {{ p.excerpt | strip | jsonify }}};
   {% endfor %}
+  /* Il proprio nome, scritto come nel campo authors delle schede: la lista degli
+     autori lo mostra in grassetto. Se un giorno cambia la forma dei nomi va
+     cambiato anche qui, altrimenti il grassetto semplicemente non compare. */
+  var IO = 'Amadori D.';
 
   /* Le stringhe nella lingua della pagina. I dati di _data/experience.yml restano
      in inglese; qui si traducono con il dizionario di _data/i18n.yml, per
@@ -326,7 +330,13 @@
         righe.push(collega(p.url, 'Link'));
       }
     }
-    var testa = v.where || (p && p.aut) || '';
+    /* Le schede tengono gli autori in testo semplice, perche' la stessa stringa
+       serve anche ai README su GitHub, dove il grassetto si scrive in un altro
+       modo. L'evidenziazione del proprio nome si aggiunge qui. */
+    var testa = v.where || '';
+    if (!testa && p && p.aut) {
+      testa = p.aut.split(IO).join('<strong>' + IO + '</strong>');
+    }
     d.innerHTML = (testa ? '<div class="xp__dove">' + testa + '</div>' : '') +
                   (righe.length ? '<ul><li>' + righe.join('</li><li>') + '</li></ul>' : '') +
                   (p && p.abs ? '<div class="xp__abs">' + p.abs + '</div>' : '');

@@ -1,6 +1,6 @@
 ---
 title: "Time Series Step Tree: A Novel Interpretable Method for Prompt Classification of Time Series"
-authors: 'Zare, O., Sala, P., Amadori, D., Chini, E., Joloudari, J.H.'
+authors: 'Zare O., Sala P., Amadori D., Chini E., Joloudari J.H.'
 collection: publications
 permalink: /publication/2026-time-series-step-tree
 excerpt: >-

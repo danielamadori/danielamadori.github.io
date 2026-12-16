@@ -31,17 +31,17 @@
 
 - 📚 **Publications:**
   - [*On-the-fly strategy synthesis for expected impacts*](https://doi.org/10.1016/j.is.2026.102843)  
-    Chini, E., Amadori, D., Sala, P. - Information Systems, vol. 145, art. 102843
+    Chini E., **Amadori D.**, Sala P. - Information Systems, vol. 145, art. 102843
   - [*Continuous Reasons for Random Forests via Budgeted Ordered Binary Decision Diagrams Compilation*](https://link.springer.com/chapter/10.1007/978-3-032-43514-9_23)  
-    Amadori, D., Chini, E., Sala, P. - 17th International Conference on Scalable Uncertainty Management (SUM 2026), Athens, Greece, LNAI vol. 17188, pp. 346-360
+    **Amadori D.**, Chini E., Sala P. - 17th International Conference on Scalable Uncertainty Management (SUM 2026), Athens, Greece, LNAI vol. 17188, pp. 346-360
   - [*Compiling the Plurality Winner of a Random Forest into OBDDs via Margin Absorption*](https://ceur-ws.org/Vol-4269/paper53.pdf)  
-    Amadori, D., Chini, E., Sala, P., Tosato, E.M.S. - Italian Conference on Theoretical Computer Science (ICTCS 2026), Udine, Italy, CEUR-WS.org vol. 4269, pp. 288-300
+    **Amadori D.**, Chini E., Sala P., Tosato E.M.S. - Italian Conference on Theoretical Computer Science (ICTCS 2026), Udine, Italy, CEUR-WS.org vol. 4269, pp. 288-300
   - [*PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes*](https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16)  
-    Chini, E., Amadori, D., Sala, P., Nasir Rajput, S., Baldi, M., Cappelletti, M. - Application and Theory of Petri Nets and Concurrency (PETRI NETS 2026), Hamburg, Germany, LNCS vol. 16567, pp. 335-346
+    Chini E., **Amadori D.**, Sala P., Nasir Rajput S., Baldi M., Cappelletti M. - Application and Theory of Petri Nets and Concurrency (PETRI NETS 2026), Hamburg, Germany, LNCS vol. 16567, pp. 335-346
   - [*DRIFTS: Distributed Robustness for Time Series is Feasible, Distributed, and Fun*](https://ieeexplore.ieee.org/document/11536523)  
-    Amadori, D., Chini, E., Sala, P. - IEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada, Spain, pp. 114-121
+    **Amadori D.**, Chini E., Sala P. - IEEE Conference on Artificial Intelligence (IEEE CAI 2026), Granada, Spain, pp. 114-121
   - [*Time Series Step Tree: A Novel Interpretable Method for Prompt Classification of Time Series*](https://link.springer.com/chapter/10.1007/978-3-032-16469-8_14)  
-    Zare, O., Sala, P., Amadori, D., Chini, E., Joloudari, J.H. - 8th International Conference on the Dynamics of Information Systems (DIS 2025), London, United Kingdom, LNCS vol. 15940, pp. 201-216
+    Zare O., Sala P., **Amadori D.**, Chini E., Joloudari J.H. - 8th International Conference on the Dynamics of Information Systems (DIS 2025), London, United Kingdom, LNCS vol. 15940, pp. 201-216
 
 - :gear: **Git statistics:**
 
