@@ -107,6 +107,9 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}" target="_blank"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
       {% endif %}
+      {% if author.dblp %}
+        <li><a href="{{ author.dblp }}" target="_blank"><i class="ai ai-dblp ai-fw"></i> DBLP</a></li>
+      {% endif %}
       {% if author.pubmed %}
         <li><a href="{{ author.pubmed }}" target="_blank"><i class="ai ai-pubmed-square ai-fw"></i> PubMed</a></li>
       {% endif %}

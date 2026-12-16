@@ -89,7 +89,8 @@ author:
   location         : "Bolzano/Verona - Italy"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  googlescholar    : #"http://yourfullgooglescholarurl.com"
+  googlescholar    : "https://scholar.google.com/citations?user=CnoKOnYAAAAJ&hl=en"
+  dblp             : "https://dblp.org/pid/428/6372.html"
   email            : "daniel.amadori AT outlook.it"
   researchgate     : # example: "https://www.researchgate.net/profile/yourprofile"
   uri              : "https://danielamadori.github.io"

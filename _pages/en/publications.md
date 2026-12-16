@@ -9,14 +9,13 @@ redirect_from:
   - /publications/
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
-
 {% include base_path %}
 
 {% include experience-timeline.html from="2025-07" flat="true" %}
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% comment %}
+  La lista delle schede stava qui ed e' stata tolta: la timeline qui sopra la
+  ripeteva per intero, perche' aprendo una pubblicazione mostra autori, sede,
+  DOI e abstract. Le schede di _publications/ restano dove sono, perche' sono
+  la fonte da cui la timeline legge quei dati.
+{% endcomment %}
