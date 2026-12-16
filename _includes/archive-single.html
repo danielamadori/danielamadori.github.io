@@ -36,7 +36,7 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
       {% endcomment %}
       {% if post.collection == 'publications' %}
         {% if post.paperurl %}
-          <a href="{{ post.paperurl }}">{{ title }}</a>
+          <a href="{{ post.paperurl }}" target="_blank" rel="noopener">{{ title }}</a>
         {% else %}
           {{ title }}
         {% endif %}
@@ -81,11 +81,11 @@ senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
     {% endcomment %}
     {% if post.collection == 'publications' %}
     {% elsif post.citation and post.paperurl %}
-      <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl }}"><u>{{ post.paperurl }}</u></a></p>
+      <p>Recommended citation: {{ post.citation }} <a href="{{ post.paperurl }}" target="_blank" rel="noopener"><u>{{ post.paperurl }}</u></a></p>
     {% elsif post.citation %}
       <p>Recommended citation: {{ post.citation }} </p>
     {% elsif post.paperurl %}
-      <p>Download <a href=" {{ post.paperurl }} "><u>here</u></a></p>
+      <p>Download <a href=" {{ post.paperurl }} " target="_blank" rel="noopener"><u>here</u></a></p>
     {% endif %}
 
   </article>

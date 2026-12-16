@@ -16,7 +16,7 @@ During my final year of the B.Sc. program, I also worked as a teacher at the sam
 
 I subsequently obtained my Master’s degree (M.Sc.) in Computer Science and Engineering from University of Verona, with a final grade of 109/110.
 
-My master’s thesis is titled *Explaining Strategies for Expected Impacts*, and two works came out of it. The tool was published as <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> at PETRI NETS 2026, and is available here: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>. The synthesis algorithm appeared as <a href="https://doi.org/10.1016/j.is.2026.102843" target="_blank">On-the-fly strategy synthesis for expected impacts</a> in *Information Systems*, vol. 145, art. 102843.
+My master’s thesis is titled *Explaining Strategies for Expected Impacts*, and two works came out of it. The tool was published as <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> at the PETRI NETS 2026 conference, and is available here: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>. The synthesis algorithm appeared as <a href="https://doi.org/10.1016/j.is.2026.102843" target="_blank">On-the-fly strategy synthesis for expected impacts</a> in the journal *Information Systems*.
 
 During my studies, I have gained experience as a tutor, teaching various subjects to undergraduate students in the B.Sc. in Computer Science, Bioinformatics and Applied Mathematics program at the same university.
 

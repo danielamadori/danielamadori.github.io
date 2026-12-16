@@ -13,7 +13,7 @@ Durante l'ultimo anno della triennale ho anche insegnato nello stesso istituto s
 
 Ho poi conseguito la laurea magistrale in Ingegneria e scienze informatiche all'Università di Verona, con 109/110.
 
-La tesi magistrale si intitola *Explaining Strategies for Expected Impacts*, e ne sono usciti due lavori. Lo strumento è stato pubblicato come <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> a PETRI NETS 2026, ed è disponibile qui: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>. L'algoritmo di sintesi è uscito come <a href="https://doi.org/10.1016/j.is.2026.102843" target="_blank">On-the-fly strategy synthesis for expected impacts</a> su *Information Systems*, vol. 145, art. 102843.
+La tesi magistrale si intitola *Explaining Strategies for Expected Impacts*, e ne sono usciti due lavori. Lo strumento è stato pubblicato come <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> alla conferenza PETRI NETS 2026, ed è disponibile qui: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>. L'algoritmo di sintesi è uscito come <a href="https://doi.org/10.1016/j.is.2026.102843" target="_blank">On-the-fly strategy synthesis for expected impacts</a> sulla rivista *Information Systems*.
 
 Durante gli studi ho lavorato come tutor, seguendo diversi insegnamenti per gli studenti delle lauree triennali in Informatica, Bioinformatica e Matematica applicata dello stesso ateneo.
 

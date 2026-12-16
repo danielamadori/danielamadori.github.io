@@ -141,14 +141,18 @@
   var PIATTA = radice.dataset.flat === 'true';
 
   var A = dati.axis;
-  /* da "2024-03" a 2024.1666… */
+  /* da "2024-03" a 2024.1666…, e da "2024-03-22" a 2024.2241…
+     Il giorno vale 1/365, cioe' sempre meno di un mese (30/365 < 1/12): due voci
+     dello stesso mese finiscono nell'ordine giusto senza sconfinare nel mese dopo.
+     Serve perche' il dottorato comincia il primo di ottobre e SUM 2026 e' il 21: a
+     sola precisione di mese le due date sono identiche e l'ordine era casuale. */
   function anno(s) {
     var p = String(s).split('-');
-    return +p[0] + ((+p[1] || 1) - 1) / 12;
+    return +p[0] + ((+p[1] || 1) - 1) / 12 + ((+p[2] || 1) - 1) / 365;
   }
   /* oggi, in anni: le voci aperte arrivano fin qui e poi mostrano la freccia */
   var adesso = new Date();
-  var OGGI = Math.min(adesso.getFullYear() + adesso.getMonth() / 12, A.end);
+  var OGGI = Math.min(adesso.getFullYear() + adesso.getMonth() / 12 + (adesso.getDate() - 1) / 365, A.end);
   /* ---- taglio ----
      Con from="2025-07" la pagina mostra solo da quella data in poi: le voci che
      finiscono prima spariscono e l'asse ricomincia li', senza tratto compresso.
