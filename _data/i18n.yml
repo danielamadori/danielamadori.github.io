@@ -16,6 +16,7 @@ en:
   follow: "Follow"
   published_in: "Published in"
   other_languages: "This page in other languages"
+  sitemap: "Sitemap"
   xp: {}
   xp_parti: {}
 
@@ -26,6 +27,7 @@ it:
   follow: "Seguimi"
   published_in: "Pubblicato in"
   other_languages: "Questa pagina in altre lingue"
+  sitemap: "Mappa del sito"
   xp:
     # gruppi e legenda
     "Education": "Formazione"
@@ -117,6 +119,7 @@ de:
   follow: "Folgen"
   published_in: "Veröffentlicht in"
   other_languages: "Diese Seite in anderen Sprachen"
+  sitemap: "Seitenübersicht"
   xp:
     # Gruppen und Legende
     "Education": "Ausbildung"

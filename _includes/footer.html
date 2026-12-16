@@ -1,26 +1,9 @@
 {% include base_path %}
 {% comment %}Le stringhe del tema seguono la lingua della pagina; le pagine
-senza lingua (quelle di servizio) ricadono sul locale del sito.{% endcomment %}
+senza lingua (quelle di servizio) ricadono sul locale del sito. Il collegamento
+alla mappa sta sulla stessa riga del copyright, per non spendere tre righe di
+pie' di pagina, e punta alla mappa della lingua che si sta leggendo.{% endcomment %}
 {% assign ui = site.data.ui-text[page.lang] | default: ui %}
+{% if page.lang %}{% capture mappa %}{{ base_path }}/{{ page.lang }}/sitemap/{% endcapture %}{% else %}{% capture mappa %}{{ base_path }}/sitemap/{% endcapture %}{% endif %}
 
-<div class="page__footer-follow">
-  <ul class="social-icons">
-    {% if ui.follow_label %}
-      <li><strong>{{ ui.follow_label }}</strong></li>
-    {% endif %}
-    {% if site.twitter.username %}
-      <li><a href="https://twitter.com/{{ site.twitter.username }}" target="_blank"><i class="fab fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
-    {% endif %}
-    {% if site.facebook.username %}
-      <li><a href="https://facebook.com/{{ site.facebook.username }}" target="_blank"><i class="fab fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
-    {% endif %}
-    {% if site.author.github %}
-      <li><a href="http://github.com/{{ site.author.github }}" target="_blank"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
-    {% endif %}
-    {% if site.author.bitbucket %}
-      <li><a href="http://bitbucket.org/{{ site.author.bitbucket }}" target="_blank"><i class="fab fa-bitbucket" aria-hidden="true"></i> Bitbucket</a></li>
-    {% endif %}
-  </ul>
-</div>
-
-<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}. {{ ui.powered_by | default: "Powered by" }} <a href="http://jekyllrb.com" rel="nofollow" target="_blank">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" target="_blank">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" target="_blank">Minimal Mistakes</a>.</div>
+<div class="page__footer-copyright"><a href="{{ mappa }}">{{ site.data.i18n[page.lang].sitemap | default: "Sitemap" }}</a> &middot; &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}. {{ ui.powered_by | default: "Powered by" }} <a href="http://jekyllrb.com" rel="nofollow" target="_blank">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io" target="_blank">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow" target="_blank">Minimal Mistakes</a>.</div>
