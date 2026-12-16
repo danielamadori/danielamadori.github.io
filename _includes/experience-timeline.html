@@ -108,7 +108,7 @@
      il passaggio del dizionario qui sotto. Un paper senza DOI, come quelli su
      CEUR-WS che non ne assegna, porta solo il link al PDF. */
   var PUB = {};
-  {% for p in site.publications %}PUB[{{ p.title | jsonify }}] = {doi: {{ p.doi | jsonify }}, url: {{ p.paperurl | jsonify }}, abs: {{ p.excerpt | strip | jsonify }}};
+  {% for p in site.publications %}PUB[{{ p.title | jsonify }}] = {aut: {{ p.authors | jsonify }}, doi: {{ p.doi | jsonify }}, url: {{ p.paperurl | jsonify }}, abs: {{ p.excerpt | strip | jsonify }}};
   {% endfor %}
 
   /* Le stringhe nella lingua della pagina. I dati di _data/experience.yml restano
@@ -325,7 +325,8 @@
         righe.push('PDF: ' + collega(p.url, dominio(p.url)));
       }
     }
-    d.innerHTML = (v.where ? '<div class="xp__dove">' + v.where + '</div>' : '') +
+    var testa = v.where || (p && p.aut) || '';
+    d.innerHTML = (testa ? '<div class="xp__dove">' + testa + '</div>' : '') +
                   (righe.length ? '<ul><li>' + righe.join('</li><li>') + '</li></ul>' : '') +
                   (p && p.abs ? '<div class="xp__abs">' + p.abs + '</div>' : '');
     return d;

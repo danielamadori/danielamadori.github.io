@@ -1,5 +1,6 @@
 ---
 title: "Compiling the Plurality Winner of a Random Forest into OBDDs via Margin Absorption"
+authors: 'Amadori, D., Chini, E., Sala, P., Tosato, E.M.S.'
 collection: publications
 permalink: /publication/2026-margin-absorption
 excerpt: >-

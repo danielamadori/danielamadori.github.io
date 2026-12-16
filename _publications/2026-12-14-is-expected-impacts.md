@@ -1,5 +1,6 @@
 ---
 title: "On-the-fly strategy synthesis for expected impacts"
+authors: 'Chini, E., Amadori, D., Sala, P.'
 collection: publications
 permalink: /publication/2026-is-expected-impacts
 excerpt: >-

@@ -1,5 +1,6 @@
 ---
 title: "Continuous Reasons for Random Forests via Budgeted Ordered Binary Decision Diagrams Compilation"
+authors: 'Amadori, D., Chini, E., Sala, P.'
 collection: publications
 permalink: /publication/2026-continuous-reasons
 excerpt: >-
