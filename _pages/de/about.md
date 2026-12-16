@@ -13,7 +13,7 @@ Im letzten Jahr des Bachelorstudiums unterrichtete ich zugleich an der Oberschul
 
 Danach erwarb ich den Masterabschluss in Informatik und Informationstechnik an der Universität Verona mit 109/110.
 
-Meine Masterarbeit trägt den Titel *Explaining Strategies for Expected Impacts*. Die Arbeit erschien als <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> auf der PETRI NETS 2026; das daraus entstandene Werkzeug ist hier verfügbar: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>.
+Meine Masterarbeit trägt den Titel *Explaining Strategies for Expected Impacts*, und daraus sind zwei Arbeiten hervorgegangen. Das Werkzeug erschien als <a href="https://link.springer.com/chapter/10.1007/978-3-032-27879-1_16" target="_blank">PACO: A Petri Net-Based Tool for Designing, Simulating, and Analyzing Multi-Objective Stochastic Processes</a> auf der PETRI NETS 2026 und ist hier verfügbar: <a href="https://danielamadori.github.io/PACO/" target="_blank">PACO</a>. Der Synthesealgorithmus erschien als <a href="https://doi.org/10.1016/j.is.2026.102843" target="_blank">On-the-fly strategy synthesis for expected impacts</a> in *Information Systems*, Bd. 145, Art. 102843.
 
 Während des Studiums arbeitete ich als Tutor und betreute verschiedene Lehrveranstaltungen für Bachelorstudierende der Informatik, der Bioinformatik und der Angewandten Mathematik derselben Universität.
 

@@ -193,6 +193,11 @@ groups:
   - id: publications
     label: Publications
     items:
+      - name: On-the-fly strategy synthesis for expected impacts
+        detail: Information Systems, vol. 145, art. 102843, December 2026
+        start: 2026-12
+        point: true
+        kind: mc
       - name: Continuous Reasons for Random Forests via Budgeted Ordered Binary Decision Diagrams Compilation
         detail: SUM 2026, Athens, 21-23 October 2026
         start: 2026-10
