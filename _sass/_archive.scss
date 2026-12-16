@@ -3,7 +3,11 @@
    ========================================================================== */
 
 .archive {
-  margin-bottom: 2em;
+  /* Nessun margine sotto: lo stacco dal pie' di pagina lo da' gia' #main, e
+     sommati facevano il doppio del vuoto sulle pagine con la linea del tempo.
+     Il contenitore dell'altro layout, .page, di suo non ne ha, quindi cosi'
+     le tre pagine hanno lo stesso distacco. */
+  margin-bottom: 0;
 
   @include breakpoint($medium) {
     @include span(12 of 12);
